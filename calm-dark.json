@@ -1,0 +1,179 @@
+{
+  "name": "calm-dark",
+  "extends": "builtin://flat",
+  "editor": {
+    "bg": "Default",
+    "after_eof_bg": "Default",
+    "line_number_bg": "Default",
+    "ruler_bg": "Default",
+    "current_line_bg": [
+      35,
+      37,
+      47
+    ],
+    "current_line_number_fg": [
+      205,
+      209,
+      218
+    ]
+  },
+  "syntax": {
+    "type": [
+      108,
+      190,
+      186
+    ],
+    "comment": {
+      "color": [
+        132,
+        140,
+        158
+      ],
+      "modifier": [
+        "italic"
+      ]
+    }
+  },
+  "ui": {
+    "file_explorer_bg": "Default",
+    "file_explorer_directory_fg": [
+      184,
+      188,
+      198
+    ],
+    "file_explorer_border_fg": [
+      68,
+      73,
+      88
+    ],
+    "file_explorer_border_focused_fg": [
+      86,
+      92,
+      110
+    ],
+    "tab_active_bg": [
+      35,
+      37,
+      47
+    ],
+    "tab_inactive_bg": "Default",
+    "tab_separator_bg": "Default",
+    "menu_bg": "Default",
+    "compose_margin_bg": "Default",
+    "status_bar_bg": "Default",
+    "status_outer_bg": "Default",
+    "status_inner_bg": "Default",
+    "status_separator_bg": "Default",
+    "status_palette_fg": [
+      150,
+      156,
+      172
+    ],
+    "status_palette_bg": "Default",
+    "status_lsp_on_fg": [
+      150,
+      156,
+      172
+    ],
+    "status_lsp_on_bg": "Default",
+    "status_lsp_actionable_fg": [
+      205,
+      170,
+      125
+    ],
+    "status_lsp_actionable_bg": "Default",
+    "status_warning_indicator_fg": [
+      205,
+      170,
+      125
+    ],
+    "status_warning_indicator_bg": "Default",
+    "status_warning_indicator_hover_fg": [
+      222,
+      190,
+      148
+    ],
+    "status_warning_indicator_hover_bg": [
+      36,
+      39,
+      48
+    ],
+    "status_error_indicator_fg": [
+      224,
+      128,
+      136
+    ],
+    "status_error_indicator_bg": "Default",
+    "status_error_indicator_hover_fg": [
+      236,
+      150,
+      156
+    ],
+    "status_error_indicator_hover_bg": [
+      36,
+      39,
+      48
+    ],
+    "file_status_added_fg": [
+      122,
+      191,
+      128
+    ],
+    "file_status_modified_fg": [
+      108,
+      166,
+      232
+    ],
+    "file_status_deleted_fg": [
+      140,
+      140,
+      140
+    ],
+    "file_status_renamed_fg": [
+      108,
+      166,
+      232
+    ],
+    "file_status_untracked_fg": [
+      209,
+      128,
+      106
+    ],
+    "file_status_conflicted_fg": [
+      224,
+      96,
+      106
+    ],
+    "scrollbar_track_fg": [
+      44,
+      47,
+      58
+    ],
+    "scrollbar_thumb_fg": [
+      78,
+      83,
+      100
+    ],
+    "scrollbar_track_hover_fg": [
+      52,
+      56,
+      68
+    ],
+    "scrollbar_thumb_hover_fg": [
+      104,
+      110,
+      128
+    ],
+    "gutter_separator_fg": [
+      60,
+      64,
+      78
+    ]
+  },
+  "chrome": {
+    "file_explorer_border": false,
+    "scrollbar_auto_hide": false,
+    "show_tilde": false,
+    "gutter_separator": true
+  }
+}

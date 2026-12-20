@@ -1,0 +1,18 @@
+{
+  "name": "calm-dark",
+  "version": "1.0.0",
+  "description": "A calm dark theme with a transparent background and soft, low-contrast chrome. Extends Fresh's built-in flat theme.",
+  "type": "theme",
+  "author": "JohnGabie",
+  "license": "MIT",
+  "repository": "https://github.com/JohnGabie/fresh-calm-dark",
+
+  "fresh": {
+    "min_version": "0.5.13",
+    "themes": [
+      { "file": "calm-dark.json", "name": "Calm Dark", "variant": "dark" }
+    ]
+  },
+
+  "keywords": ["color-theme", "theme", "dark", "calm", "transparent"]
+}
